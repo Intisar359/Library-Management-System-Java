@@ -1,0 +1,7 @@
+Issued Books Details:
+Title: AIUB MAN
+Author: ab1
+Publisher: INTISAR
+Price: $1000.0
+Category: FANTASY NOVEL
+
